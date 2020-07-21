@@ -1,7 +1,7 @@
   * [Home](./Home)
   * Data Pipelines
-    * [Kinesis](./Data Pipelines%3A%20Kinesis)
-    * [Redshift](./Data Pipelines%3A%20Redshift)
+    * [Kinesis](./Data%20Pipelines%3A%20Kinesis)
+    * [Redshift](./Data%20Pipelines%3A%20Redshift)
   * [Databases](./Databases)
     * [NoSQL](./Databases%3A%20NoSQL)
       * [Bigtable](./Databases%3A%20NoSQL%3A%20Bigtable)
